@@ -1,0 +1,37 @@
+{
+  // ================================================================
+  // LangChain Claw 配置文件
+  // 将此文件复制为 config.jsonc 并填写实际值
+  // ================================================================
+
+  // LLM 配置（兼容 OpenAI 接口）
+  "llm": {
+    "base_url": "https://api.openai.com/v1",   // OpenAI: https://api.openai.com/v1
+    "api_key": "sk-your-api-key-here",          // 你的 API Key
+    "model": "gpt-4o-mini",                     // 模型名称
+    "temperature": 0.7,                         // 生成温度 0.0-2.0
+    "max_tokens": 8192                          // 最大 token 数
+  },
+
+  // 飞书应用配置
+  // 在 https://open.feishu.cn/app 创建企业自建应用获取以下信息
+  "lark": {
+    "app_id": "cli_your_app_id_here",          // 应用 App ID
+    "app_secret": "your_app_secret_here",       // 应用 App Secret
+    "encrypt_key": "",                          // 消息加密密钥（WebSocket 模式留空）
+    "verification_token": "",                   // 验证 Token（WebSocket 模式留空）
+    "allow_from": []                            // 用户白名单（open_id 列表），空列表允许所有用户
+  },
+
+  // Agent 行为配置（可选，有默认值）
+  "agent": {
+    "system_prompt": "You are a helpful AI assistant. Use the available tools to answer questions accurately. Always be concise and helpful.",
+    "max_tool_iterations": 10
+  },
+
+  // 工具配置（可选）
+  "tools": {
+    "tavily_api_key": null,           // Tavily 搜索 API Key，为 null 时禁用搜索工具
+    "search_max_results": 5           // 搜索最大返回结果数
+  }
+}

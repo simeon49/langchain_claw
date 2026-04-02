@@ -12,7 +12,11 @@ wheels/
 # IDE-specific files
 .idea/
 .vscode/
+.ruff_cache
+.pytest_cache
+
 
 # Logs
 logs/
 *.log
+
