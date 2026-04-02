@@ -1,0 +1,29 @@
+[project]
+name = "langchain-claw"
+version = "0.1.0"
+description = "a agnet bot similar to the openclaw based on langchain"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "langchain>=1.2.14",
+    "lark-oapi>=1.5.3",
+    "loguru>=0.7.3",
+    "mcp>=1.26.0",
+    "pydantic>=2.12.5",
+    "rich>=14.3.3",
+    "typer>=0.24.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=9.0.2",
+    "ruff>=0.15.8",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W"]
+ignore = ["E501"]
